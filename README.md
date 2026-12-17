@@ -23,6 +23,7 @@ Past Light builds deterministic engineering software: JetBrains IDE diagnostics 
 | **eu-uk-public-tender-diff** | Official EU TED v3 & UK Find a Tender OCDS public procurement notices, CPV filtering, and corrigenda diff tracking | [apify.com/zhengheee/eu-uk-public-tender-diff](https://apify.com/zhengheee/eu-uk-public-tender-diff) |
 | **us-eu-product-recall-warning-unified** | Unified US (FDA, CPSC, NHTSA, USDA FSIS) & EU Safety Gate product recall and safety warning intelligence feed | [apify.com/zhengheee/us-eu-product-recall-warning-unified](https://apify.com/zhengheee/us-eu-product-recall-warning-unified) |
 | **sec-formd-8k-deal-feed** | Official U.S. SEC EDGAR Form D startup funding & Form 8-K material event feed with pooled-fund filtering and priority scoring | [apify.com/zhengheee/sec-formd-8k-deal-feed](https://apify.com/zhengheee/sec-formd-8k-deal-feed) |
+| **clinicaltrials-biotech-diff** | Official US ClinicalTrials.gov v2 Phase 2/3 biotech trial status, primary completion, and protocol catalyst diffs | [apify.com/zhengheee/clinicaltrials-biotech-diff](https://apify.com/zhengheee/clinicaltrials-biotech-diff) |
 
 ### Open-Source CLI & n8n Starters
 
@@ -31,6 +32,8 @@ Past Light builds deterministic engineering software: JetBrains IDE diagnostics 
 | **[ai-cloud-pricing-watch](https://github.com/PastLiiight/ai-cloud-pricing-watch)** | Zero-dependency Python CLI, n8n alert template, and daily auto-refreshed [LIVE-PRICING-INDEX.md](https://github.com/PastLiiight/ai-cloud-pricing-watch/blob/main/LIVE-PRICING-INDEX.md) | [![CI](https://github.com/PastLiiight/ai-cloud-pricing-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/ai-cloud-pricing-watch/actions/workflows/ci.yml) |
 | **[eu-uk-tender-mcp-n8n-starter](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter)** | Zero-dependency EU TED v3 & UK FTS OCDS CLI plus daily n8n CPV & amendment alert template | [![CI](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/ci.yml) |
 | **[sec-formd-8k-n8n-starter](https://github.com/PastLiiight/sec-formd-8k-n8n-starter)** | Zero-dependency SEC EDGAR Form D & 8-K CLI plus 5-node n8n high-priority deal alert template | [![CI](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/actions/workflows/ci.yml) |
+| **[us-eu-recall-n8n-starter](https://github.com/PastLiiight/us-eu-recall-n8n-starter)** | Zero-dependency US (FDA, CPSC, NHTSA, FSIS) & EU Safety Gate recall CLI plus n8n alert template | [![CI](https://github.com/PastLiiight/us-eu-recall-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/us-eu-recall-n8n-starter/actions/workflows/ci.yml) |
+| **[clinicaltrials-biotech-n8n-starter](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter)** | Zero-dependency US ClinicalTrials.gov v2 Phase 2/3 biotech catalyst CLI plus n8n alert template | [![CI](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/actions/workflows/ci.yml) |
 
 ### Engineering Audits, Private Watchlists & Launch Films
 
