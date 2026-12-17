@@ -10,7 +10,7 @@ Past Light builds deterministic engineering software: **7/7 live offline JetBrai
 
 ### Pinned — 7/7 Live JetBrains IDE Plugins, Zero-Port MCP Hub & 5 Free GitHub Actions
 
-**Unified Zero-Port MCP Hub:** **[PastLiiight/local-precommit-mcp-gates](https://github.com/PastLiiight/local-precommit-mcp-gates)** [![CI](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml) [![Glama MCP](https://glama.ai/mcp/servers/@PastLiiight/local-precommit-mcp-gates/badge)](https://glama.ai/mcp/servers/@PastLiiight/local-precommit-mcp-gates) — Auto-discovers installed JetBrains plugins & bundled JBR across Windows, macOS, and Linux to connect **Claude Code, Cursor, Codex CLI, Windsurf, and Junie** to 7 offline zero-port `stdio` JVM analyzers with zero cloud uploads and zero open localhost TCP ports.
+**Unified Zero-Port MCP Hub:** **[PastLiiight/local-precommit-mcp-gates](https://github.com/PastLiiight/local-precommit-mcp-gates)** [![CI](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml) — Auto-discovers installed JetBrains plugins & bundled JBR across Windows, macOS, and Linux to connect **Claude Code, Cursor, Codex CLI, Windsurf, and Junie** to 7 offline zero-port `stdio` JVM analyzers with zero cloud uploads and zero open localhost TCP ports.
 
 | Plugin | Local Scope & Zero-Port Stdio MCP | JetBrains Marketplace (7/7 Live) | Launch Film (60fps) | Free GitHub Action (PR Gate) |
 | --- | --- | --- | --- | --- |
