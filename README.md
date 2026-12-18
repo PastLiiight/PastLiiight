@@ -4,15 +4,15 @@
   <img alt="Past Light — Deterministic developer tools, commercial data feeds, and launch engineering" src="./banner-dark.svg" width="100%" />
 </picture>
 
-Past Light builds deterministic engineering software: **7/7 live offline JetBrains Marketplace plugins** wired to a zero-port stdio MCP hub with **7 60fps launch films** and **5 free CI GitHub Actions**; **16 daily self-updating open-source public-data CLI & n8n starters** backed by **5 live commercial [Apify Store](https://apify.com/zhengheee) Actors and 40 live SEO example feeds**; and reproducible engineering audits and product launch films.
+Past Light builds deterministic engineering software: **8/8 live offline JetBrains Marketplace plugins (55 zero-port stdio MCP tools, 100% Free Community Edition compatible)** with **8 60fps launch films** and **6 free CI GitHub Actions**; **2 free zero-upload browser diagnostic tools**; **16 daily self-updating open-source public-data CLI & n8n starters** backed by **5 live commercial [Apify Store](https://apify.com/zhengheee) Actors and 50 live public example tasks**; and reproducible engineering audits, weekly briefings, and product launch films.
 
 ---
 
-### Pinned — 7/7 Live JetBrains IDE Plugins, Zero-Port MCP Hub & 5 Free GitHub Actions
+### Pinned — 8/8 Live JetBrains IDE Plugins (55 Zero-Port Stdio MCP Tools) & 6 Free GitHub Actions
 
-**Unified Zero-Port MCP Hub:** **[PastLiiight/local-precommit-mcp-gates](https://github.com/PastLiiight/local-precommit-mcp-gates)** [![CI](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml) — Auto-discovers installed JetBrains plugins & bundled JBR across Windows, macOS, and Linux to connect **Claude Code, Cursor, Codex CLI, Windsurf, and Junie** to 7 offline zero-port `stdio` JVM analyzers with zero cloud uploads and zero open localhost TCP ports.
+**Unified Zero-Port MCP Hub:** **[PastLiiight/local-precommit-mcp-gates](https://github.com/PastLiiight/local-precommit-mcp-gates)** [![CI](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml) — Auto-discovers installed JetBrains plugins & bundled JBR across Windows, macOS, and Linux to connect **Claude Code, Cursor, Codex CLI, Windsurf, and Junie** to **55 offline zero-port `stdio` MCP tools** across all **8 plugins** (**100% Free Community Edition compatible**, zero cloud uploads, zero open localhost TCP ports).
 
-| Plugin | Local Scope & Zero-Port Stdio MCP | JetBrains Marketplace (7/7 Live) | Launch Film (60fps) | Free GitHub Action (PR Gate) |
+| Plugin | Local Scope & Zero-Port Stdio MCP | JetBrains Marketplace (8/8 Live) | Launch Film (60fps) | Free GitHub Action (PR Gate) |
 | --- | --- | --- | --- | --- |
 | **LogSieve** | Multi-GB crash log forensics, error cluster triage, and stack-trace extraction | [#37223 (Live)](https://plugins.jetbrains.com/plugin/37223-logsieve--large-log-error-triage--mcp) | [Watch (YouTube)](https://www.youtube.com/watch?v=ejzqolD0RlU) | Local IDE & MCP |
 | **CycleCut** | Architecture dependency guard and minimal cycle cut-edge planner | [#37284 (Live)](https://plugins.jetbrains.com/plugin/37284-cyclecut--architecture-guard-cut-planner--mcp) | [Watch (YouTube)](https://www.youtube.com/watch?v=YXmmsEuvfoM) | Local IDE & MCP |
@@ -21,18 +21,28 @@ Past Light builds deterministic engineering software: **7/7 live offline JetBrai
 | **BurnValve** | Cloud FinOps & AI spend gate: runaway LLM loops missing `max_tokens`/timeouts & Terraform/K8s/Serverless cost bombs | [#37459 (Live)](https://plugins.jetbrains.com/plugin/37459-burnvalve--cloud-finops-ai-spend-gate--mcp) | [Watch (YouTube)](https://www.youtube.com/watch?v=sY5_yhCiVlw) | [burnvalve-finops-gate-action](https://github.com/PastLiiight/burnvalve-finops-gate-action) |
 | **SpecCinch** | Structural Git `HEAD`-vs-staged breaking-change gate across OpenAPI 3, Protobuf/gRPC, GraphQL, AsyncAPI & TypeScript DTOs | [#37460 (Live)](https://plugins.jetbrains.com/plugin/37460-speccinch--api-contract-breaking-change-gate--mcp) | [Watch (YouTube)](https://www.youtube.com/watch?v=idO6ujGVofo) | [speccinch-contract-gate-action](https://github.com/PastLiiight/speccinch-contract-gate-action) |
 | **PiiWeir** | PII / HIPAA / PCI-DSS / SOC 2 leak gate across logs, OpenTelemetry/Sentry spans, `toString()`, URL queries & Luhn PAN literals | [#37461 (Live)](https://plugins.jetbrains.com/plugin/37461-piiweir--pii-hipaa-pci-data-flow-leak-gate--mcp) | [Watch (YouTube)](https://www.youtube.com/watch?v=LLgh7fGPyW8) | [piiweir-compliance-gate-action](https://github.com/PastLiiight/piiweir-compliance-gate-action) |
+| **FaultChoke** | Idempotency, retry-storm, missing-timeout, circuit-breaker & concurrency reliability gate for backend services and payments | [#37470 (Live)](https://plugins.jetbrains.com/plugin/37470-faultchoke--idempotency-retry-storm--concurrency-gate--mcp) | [Watch (YouTube)](https://youtu.be/SNnoxRFWKQo) | [faultchoke-reliability-gate-action](https://github.com/PastLiiight/faultchoke-reliability-gate-action) |
 
 ---
 
-### 16 Daily Self-Updating Open-Source Data Starters & 40 Live Apify SEO Example Feeds
+### Free Zero-Upload Browser Diagnostic Tools
 
-Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-node n8n workflow JSON, and a daily GitHub Actions `LIVE-*.md` snapshot refreshed directly from official public endpoints. Feeds #1–#5 are live on Apify Store with **40 pre-configured public SEO example feeds** (8 vertical configurations per Actor).
+| Free Tool | What It Checks Locally in Your Browser (Zero File Upload) | Live App |
+| --- | --- | --- |
+| **ADA Title II PDF/UA Instant Pre-Checker** | Instant client-side PDF/UA structure, tag tree, metadata, language & WCAG accessibility pre-check before federal/public-sector publishing | [pastlight.dev/pdf-check.html](https://pastlight.dev/pdf-check.html) |
+| **AI Search & AI Shopping Citation Checker** | Instant zero-upload audit for `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, Shopify `/api/mcp`, `Alexa for Shopping` & `ChatGPT Shopping` readiness | [pastlight.dev/ai-check.html](https://pastlight.dev/ai-check.html) |
+
+---
+
+### 16 Daily Self-Updating Open-Source Data Starters & 50 Live Apify Public Example Tasks
+
+Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-node n8n workflow JSON, and a daily GitHub Actions `LIVE-*.md` snapshot refreshed directly from official public endpoints. Feeds #1–#5 are live on Apify Store with **50 pre-configured public SEO example tasks** (10 vertical configurations per Actor).
 
 #### 1. Wall Street, Capital Markets & KYB Intelligence
 
 | Feed & Commercial Status | Open-Source Repo, Daily Live Index & n8n Template | CI |
 | --- | --- | --- |
-| **SEC Form D & 8-K Deal Feed** — [Apify Store](https://apify.com/zhengheee/sec-formd-8k-deal-feed) · [8 Live Examples](#40-live-apify-store-seo-example-feeds-8-per-actor) | **[sec-formd-8k-n8n-starter](https://github.com/PastLiiight/sec-formd-8k-n8n-starter)** · [LIVE-SEC-DEALS.md](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/blob/main/LIVE-SEC-DEALS.md) · [n8n JSON](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/blob/main/n8n-sec-deal-alert.json) | [![CI](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/actions/workflows/ci.yml) |
+| **SEC Form D & 8-K Deal Feed** — [Apify Store](https://apify.com/zhengheee/sec-formd-8k-deal-feed) · [10 Live Examples](#50-live-apify-store-seo-example-feeds-10-per-actor) | **[sec-formd-8k-n8n-starter](https://github.com/PastLiiight/sec-formd-8k-n8n-starter)** · [LIVE-SEC-DEALS.md](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/blob/main/LIVE-SEC-DEALS.md) · [n8n JSON](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/blob/main/n8n-sec-deal-alert.json) | [![CI](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/sec-formd-8k-n8n-starter/actions/workflows/ci.yml) |
 | **SEC 13D/13G Activist & 13F Whale Diff** — `OSS & n8n Live · Apify Store Queued` | **[sec-13d-13f-whale-diff-starter](https://github.com/PastLiiight/sec-13d-13f-whale-diff-starter)** · [LIVE-WHALE-FILINGS.md](https://github.com/PastLiiight/sec-13d-13f-whale-diff-starter/blob/main/LIVE-WHALE-FILINGS.md) · [n8n JSON](https://github.com/PastLiiight/sec-13d-13f-whale-diff-starter/blob/main/n8n-sec-whale-alert.json) | [![CI](https://github.com/PastLiiight/sec-13d-13f-whale-diff-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/sec-13d-13f-whale-diff-starter/actions/workflows/ci.yml) |
 | **SEC Form 4 Insider Cluster Buys & Form 144** — `OSS & n8n Live · Apify Store Queued` | **[sec-form4-144-insider-diff-starter](https://github.com/PastLiiight/sec-form4-144-insider-diff-starter)** · [LIVE-INSIDER-SIGNALS.md](https://github.com/PastLiiight/sec-form4-144-insider-diff-starter/blob/main/LIVE-INSIDER-SIGNALS.md) · [n8n JSON](https://github.com/PastLiiight/sec-form4-144-insider-diff-starter/blob/main/n8n-sec-insider-alert.json) | [![CI](https://github.com/PastLiiight/sec-form4-144-insider-diff-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/sec-form4-144-insider-diff-starter/actions/workflows/ci.yml) |
 | **GLEIF LEI KYB & Corporate Ownership Risk** — `OSS & n8n Live · Apify Store Queued` | **[gleif-lei-kyb-n8n-starter](https://github.com/PastLiiight/gleif-lei-kyb-n8n-starter)** · [LIVE-GLEIF-KYB.md](https://github.com/PastLiiight/gleif-lei-kyb-n8n-starter/blob/main/LIVE-GLEIF-KYB.md) · [n8n JSON](https://github.com/PastLiiight/gleif-lei-kyb-n8n-starter/blob/main/n8n-gleif-kyb-alert.json) | [![CI](https://github.com/PastLiiight/gleif-lei-kyb-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/gleif-lei-kyb-n8n-starter/actions/workflows/ci.yml) |
@@ -41,8 +51,8 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
 
 | Feed & Commercial Status | Open-Source Repo, Daily Live Index & n8n Template | CI |
 | --- | --- | --- |
-| **US FDA & EU Safety Gate Recalls** — [Apify Store](https://apify.com/zhengheee/us-eu-product-recall-warning-unified) · [8 Live Examples](#40-live-apify-store-seo-example-feeds-8-per-actor) | **[us-eu-recall-n8n-starter](https://github.com/PastLiiight/us-eu-recall-n8n-starter)** · [LIVE-RECALLS.md](https://github.com/PastLiiight/us-eu-recall-n8n-starter/blob/main/LIVE-RECALLS.md) · [n8n JSON](https://github.com/PastLiiight/us-eu-recall-n8n-starter/blob/main/n8n-recall-alert.json) | [![CI](https://github.com/PastLiiight/us-eu-recall-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/us-eu-recall-n8n-starter/actions/workflows/ci.yml) |
-| **ClinicalTrials.gov v2 Biotech Catalysts** — [Apify Store](https://apify.com/zhengheee/clinicaltrials-biotech-diff) · [8 Live Examples](#40-live-apify-store-seo-example-feeds-8-per-actor) | **[clinicaltrials-biotech-n8n-starter](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter)** · [LIVE-BIOTECH-CATALYSTS.md](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/blob/main/LIVE-BIOTECH-CATALYSTS.md) · [n8n JSON](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/blob/main/n8n-biotech-catalyst-alert.json) | [![CI](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/actions/workflows/ci.yml) |
+| **US FDA & EU Safety Gate Recalls** — [Apify Store](https://apify.com/zhengheee/us-eu-product-recall-warning-unified) · [10 Live Examples](#50-live-apify-store-seo-example-feeds-10-per-actor) | **[us-eu-recall-n8n-starter](https://github.com/PastLiiight/us-eu-recall-n8n-starter)** · [LIVE-RECALLS.md](https://github.com/PastLiiight/us-eu-recall-n8n-starter/blob/main/LIVE-RECALLS.md) · [n8n JSON](https://github.com/PastLiiight/us-eu-recall-n8n-starter/blob/main/n8n-recall-alert.json) | [![CI](https://github.com/PastLiiight/us-eu-recall-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/us-eu-recall-n8n-starter/actions/workflows/ci.yml) |
+| **ClinicalTrials.gov v2 Biotech Catalysts** — [Apify Store](https://apify.com/zhengheee/clinicaltrials-biotech-diff) · [10 Live Examples](#50-live-apify-store-seo-example-feeds-10-per-actor) | **[clinicaltrials-biotech-n8n-starter](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter)** · [LIVE-BIOTECH-CATALYSTS.md](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/blob/main/LIVE-BIOTECH-CATALYSTS.md) · [n8n JSON](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/blob/main/n8n-biotech-catalyst-alert.json) | [![CI](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/clinicaltrials-biotech-n8n-starter/actions/workflows/ci.yml) |
 | **FDA 510(k), PMA & Drugs@FDA Approvals** — `OSS & n8n Live · Apify Store Queued` | **[fda-approvals-n8n-starter](https://github.com/PastLiiight/fda-approvals-n8n-starter)** · [LIVE-FDA-APPROVALS.md](https://github.com/PastLiiight/fda-approvals-n8n-starter/blob/main/LIVE-FDA-APPROVALS.md) · [n8n JSON](https://github.com/PastLiiight/fda-approvals-n8n-starter/blob/main/n8n-fda-approvals-alert.json) | [![CI](https://github.com/PastLiiight/fda-approvals-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/fda-approvals-n8n-starter/actions/workflows/ci.yml) |
 | **PubMed Clinical Trials, Drugs & NIH Grants** — `OSS & n8n Live · Apify Store Queued` | **[pubmed-biomed-n8n-starter](https://github.com/PastLiiight/pubmed-biomed-n8n-starter)** · [LIVE-PUBMED-SIGNALS.md](https://github.com/PastLiiight/pubmed-biomed-n8n-starter/blob/main/LIVE-PUBMED-SIGNALS.md) · [n8n JSON](https://github.com/PastLiiight/pubmed-biomed-n8n-starter/blob/main/n8n-pubmed-biomed-alert.json) | [![CI](https://github.com/PastLiiight/pubmed-biomed-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/pubmed-biomed-n8n-starter/actions/workflows/ci.yml) |
 
@@ -50,7 +60,7 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
 
 | Feed & Commercial Status | Open-Source Repo, Daily Live Index & n8n Template | CI |
 | --- | --- | --- |
-| **SaaS, Cloud & AI API Pricing Diff** — [Apify Store](https://apify.com/zhengheee/saas-ai-pricing-diff) · [8 Live Examples](#40-live-apify-store-seo-example-feeds-8-per-actor) | **[ai-cloud-pricing-watch](https://github.com/PastLiiight/ai-cloud-pricing-watch)** · [LIVE-PRICING-INDEX.md](https://github.com/PastLiiight/ai-cloud-pricing-watch/blob/main/LIVE-PRICING-INDEX.md) · [n8n JSON](https://github.com/PastLiiight/ai-cloud-pricing-watch/blob/main/n8n-pricing-diff-alert.json) | [![CI](https://github.com/PastLiiight/ai-cloud-pricing-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/ai-cloud-pricing-watch/actions/workflows/ci.yml) |
+| **SaaS, Cloud & AI API Pricing Diff** — [Apify Store](https://apify.com/zhengheee/saas-ai-pricing-diff) · [10 Live Examples](#50-live-apify-store-seo-example-feeds-10-per-actor) | **[ai-cloud-pricing-watch](https://github.com/PastLiiight/ai-cloud-pricing-watch)** · [LIVE-PRICING-INDEX.md](https://github.com/PastLiiight/ai-cloud-pricing-watch/blob/main/LIVE-PRICING-INDEX.md) · [n8n JSON](https://github.com/PastLiiight/ai-cloud-pricing-watch/blob/main/n8n-pricing-diff-alert.json) | [![CI](https://github.com/PastLiiight/ai-cloud-pricing-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/ai-cloud-pricing-watch/actions/workflows/ci.yml) |
 | **CISA KEV, GitHub GHSA & EPSS Zero-Days** — `OSS & n8n Live · Apify Store Queued` | **[cisa-kev-ghsa-n8n-starter](https://github.com/PastLiiight/cisa-kev-ghsa-n8n-starter)** · [LIVE-KEV-GHSA.md](https://github.com/PastLiiight/cisa-kev-ghsa-n8n-starter/blob/main/LIVE-KEV-GHSA.md) · [n8n JSON](https://github.com/PastLiiight/cisa-kev-ghsa-n8n-starter/blob/main/n8n-kev-ghsa-alert.json) | [![CI](https://github.com/PastLiiight/cisa-kev-ghsa-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/cisa-kev-ghsa-n8n-starter/actions/workflows/ci.yml) |
 | **AI API & Cloud Live Outage / Failover Diff** — `OSS & n8n Live · Apify Store Queued` | **[ai-cloud-outage-diff-starter](https://github.com/PastLiiight/ai-cloud-outage-diff-starter)** · [LIVE-CLOUD-STATUS.md](https://github.com/PastLiiight/ai-cloud-outage-diff-starter/blob/main/LIVE-CLOUD-STATUS.md) · [n8n JSON](https://github.com/PastLiiight/ai-cloud-outage-diff-starter/blob/main/n8n-ai-cloud-outage-alert.json) | [![CI](https://github.com/PastLiiight/ai-cloud-outage-diff-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/ai-cloud-outage-diff-starter/actions/workflows/ci.yml) |
 
@@ -58,18 +68,18 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
 
 | Feed & Commercial Status | Open-Source Repo, Daily Live Index & n8n Template | CI |
 | --- | --- | --- |
-| **EU TED v3 & UK Find a Tender Diff** — [Apify Store](https://apify.com/zhengheee/eu-uk-public-tender-diff) · [8 Live Examples](#40-live-apify-store-seo-example-feeds-8-per-actor) | **[eu-uk-tender-mcp-n8n-starter](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter)** · [LIVE-TENDERS.md](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/blob/main/LIVE-TENDERS.md) · [n8n JSON](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/blob/main/n8n-tender-alert.json) | [![CI](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/ci.yml) |
+| **EU TED v3 & UK Find a Tender Diff** — [Apify Store](https://apify.com/zhengheee/eu-uk-public-tender-diff) · [10 Live Examples](#50-live-apify-store-seo-example-feeds-10-per-actor) | **[eu-uk-tender-mcp-n8n-starter](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter)** · [LIVE-TENDERS.md](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/blob/main/LIVE-TENDERS.md) · [n8n JSON](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/blob/main/n8n-tender-alert.json) | [![CI](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/eu-uk-tender-mcp-n8n-starter/actions/workflows/ci.yml) |
 | **US Federal Contract Awards & Recompete** — `OSS & n8n Live · Apify Store Queued` | **[us-govcon-awards-n8n-starter](https://github.com/PastLiiight/us-govcon-awards-n8n-starter)** · [LIVE-GOVCON-AWARDS.md](https://github.com/PastLiiight/us-govcon-awards-n8n-starter/blob/main/LIVE-GOVCON-AWARDS.md) · [n8n JSON](https://github.com/PastLiiight/us-govcon-awards-n8n-starter/blob/main/n8n-govcon-award-alert.json) | [![CI](https://github.com/PastLiiight/us-govcon-awards-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/us-govcon-awards-n8n-starter/actions/workflows/ci.yml) |
 | **US Federal Register Compliance Deadlines** — `OSS & n8n Live · Apify Store Queued` | **[us-reg-compliance-n8n-starter](https://github.com/PastLiiight/us-reg-compliance-n8n-starter)** · [LIVE-COMPLIANCE-DEADLINES.md](https://github.com/PastLiiight/us-reg-compliance-n8n-starter/blob/main/LIVE-COMPLIANCE-DEADLINES.md) · [n8n JSON](https://github.com/PastLiiight/us-reg-compliance-n8n-starter/blob/main/n8n-reg-compliance-alert.json) | [![CI](https://github.com/PastLiiight/us-reg-compliance-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/us-reg-compliance-n8n-starter/actions/workflows/ci.yml) |
 | **US Federal Grants & SBIR Funding** — `OSS & n8n Live · Apify Store Queued` | **[us-grants-funding-n8n-starter](https://github.com/PastLiiight/us-grants-funding-n8n-starter)** · [LIVE-FEDERAL-GRANTS.md](https://github.com/PastLiiight/us-grants-funding-n8n-starter/blob/main/LIVE-FEDERAL-GRANTS.md) · [n8n JSON](https://github.com/PastLiiight/us-grants-funding-n8n-starter/blob/main/n8n-grants-funding-alert.json) | [![CI](https://github.com/PastLiiight/us-grants-funding-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/us-grants-funding-n8n-starter/actions/workflows/ci.yml) |
 | **SAM.gov Active Federal RFPs & Set-Asides** — `OSS & n8n Live · Apify Store Queued` | **[sam-gov-contracts-n8n-starter](https://github.com/PastLiiight/sam-gov-contracts-n8n-starter)** · [LIVE-SAM-OPPORTUNITIES.md](https://github.com/PastLiiight/sam-gov-contracts-n8n-starter/blob/main/LIVE-SAM-OPPORTUNITIES.md) · [n8n JSON](https://github.com/PastLiiight/sam-gov-contracts-n8n-starter/blob/main/n8n-sam-contracts-alert.json) | [![CI](https://github.com/PastLiiight/sam-gov-contracts-n8n-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/sam-gov-contracts-n8n-starter/actions/workflows/ci.yml) |
 
-#### 40 Live Apify Store SEO Example Feeds (8 per Actor)
+#### 50 Live Apify Store SEO Example Feeds (10 per Actor)
 
 <details>
-<summary>Expand all 40 pre-configured public Apify Store example tasks (1-click run & API endpoints)</summary>
+<summary>Expand all 50 pre-configured public Apify Store example tasks (1-click run & API endpoints)</summary>
 
-- **SaaS, Cloud & AI API Pricing Diff (8):**
+- **SaaS, Cloud & AI API Pricing Diff (10):**
   [AI API Pricing](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/ai-api-pricing-tracker-openai-anthropic) ·
   [LLM & Voice AI](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/llm-api-token-pricing-diff-monitor) ·
   [Cloud & Database](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/cloud-hosting-database-pricing-monitor) ·
@@ -77,8 +87,10 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
   [Ecommerce & SaaS](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/ecommerce-saas-enterprise-pricing-tracker) ·
   [AI Agent Coding Stack](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/ai-agent-coding-stack-pricing-monitor) ·
   [Serverless & Payments](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/serverless-edge-payments-api-pricing) ·
-  [Observability & Ops](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/observability-product-ops-saas-pricing)
-- **EU TED v3 & UK Find a Tender Diff (8):**
+  [Observability & Ops](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/observability-product-ops-saas-pricing) ·
+  [PaaS & VPS Cloud](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/paas-containers-vps-cloud-pricing-diff) ·
+  [DTC & Marketing Automation](https://apify.com/zhengheee/saas-ai-pricing-diff/examples/marketing-ecommerce-automation-pricing)
+- **EU TED v3 & UK Find a Tender Diff (10):**
   [General EU/UK Feed](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-public-tender-diff-task) ·
   [Cybersecurity & IT](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-cybersecurity-it-public-tenders) ·
   [Healthcare & MedTech](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-healthcare-medtech-tenders) ·
@@ -86,8 +98,10 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
   [Green Energy & CleanTech](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-green-energy-cleantech-tenders) ·
   [Defense & Aerospace](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-defense-aerospace-security-tenders) ·
   [Infrastructure & Transport](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-infrastructure-smart-transport-tenders) ·
-  [Finance, Legal & Audit](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-finance-legal-consulting-tenders)
-- **US FDA & EU Safety Gate Recalls & Warning Letters (8):**
+  [Finance, Legal & Audit](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-finance-legal-consulting-tenders) ·
+  [Education & University R&D](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-education-university-public-tenders) ·
+  [Logistics & Supply Chain](https://apify.com/zhengheee/eu-uk-public-tender-diff/examples/eu-uk-logistics-supply-chain-tenders)
+- **US FDA & EU Safety Gate Recalls & Warning Letters (10):**
   [Class I & Safety Gate](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/fda-class-1-recalls-warning-letters-feed) ·
   [Food & Allergen Class I](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/fda-food-allergen-class-1-recalls) ·
   [Medical Device Recalls](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/fda-medical-device-safety-recalls) ·
@@ -95,8 +109,10 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
   [EU RAPEX Consumer](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/eu-safety-gate-consumer-product-recalls) ·
   [Rx & OTC Drug Recalls](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/fda-rx-otc-pharmaceutical-drug-recalls) ·
   [Supplements & Infant](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/fda-dietary-supplement-infant-safety-alerts) ·
-  [EU Toys & Electronics](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/eu-safety-gate-toys-electronics-recalls)
-- **SEC EDGAR Form D & 8-K Deal Feed (8):**
+  [EU Toys & Electronics](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/eu-safety-gate-toys-electronics-recalls) ·
+  [Cosmetics & Personal Care](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/fda-cosmetics-personal-care-recalls-warnings) ·
+  [EU Automotive & Machinery](https://apify.com/zhengheee/us-eu-product-recall-warning-unified/examples/eu-safety-gate-automotive-machinery-recalls)
+- **SEC EDGAR Form D & 8-K Deal Feed (10):**
   [$1M+ Funded Startups](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/newly-funded-us-startups-sec-form-d-leads) ·
   [US AI & SaaS Seed/A](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-ai-saas-seed-series-a-form-d-leads) ·
   [Biotech & Healthcare](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-biotech-healthcare-form-d-funding) ·
@@ -104,8 +120,10 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
   [Public 8-K M&A & C-Suite](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-public-company-8k-ma-executive-changes) ·
   [FinTech & Banking](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-fintech-banking-insurance-form-d-leads) ·
   [Energy & Manufacturing](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-energy-manufacturing-industrial-form-d) ·
-  [New VC, Hedge & PE Funds](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-new-vc-hedge-private-equity-funds-form-d)
-- **ClinicalTrials.gov v2 Biotech Catalysts (8):**
+  [New VC, Hedge & PE Funds](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-new-vc-hedge-private-equity-funds-form-d) ·
+  [Consumer & Retail](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-consumer-retail-ecommerce-form-d-funding) ·
+  [Public 8-K Earnings & Debt](https://apify.com/zhengheee/sec-formd-8k-deal-feed/examples/us-public-company-8k-earnings-debt-events)
+- **ClinicalTrials.gov v2 Biotech Catalysts (10):**
   [All Phase 2/3 Catalysts](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/phase-2-3-biotech-trial-catalysts-feed) ·
   [Oncology Phase 3](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/oncology-phase-3-biotech-catalysts) ·
   [GLP-1 & Obesity](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/glp1-obesity-metabolic-clinical-trials) ·
@@ -113,17 +131,21 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
   [CNS & Neurology](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/cns-neurology-phase-2-3-pharma-trials) ·
   [Immunology & Autoimmune](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/immunology-autoimmune-phase-2-3-trials) ·
   [Cardiovascular & HF](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/cardiovascular-heart-failure-biotech-trials) ·
-  [Vaccines & Infectious](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/vaccines-infectious-disease-trial-catalysts)
+  [Vaccines & Infectious](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/vaccines-infectious-disease-trial-catalysts) ·
+  [Dermatology & Ophthalmology](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/dermatology-ophthalmology-phase-2-3-trials) ·
+  [Women's Health & Pediatric](https://apify.com/zhengheee/clinicaltrials-biotech-diff/examples/womens-health-pediatric-clinical-trials)
 
 </details>
 
 ---
 
-### Engineering Audits, Private Watchlists & Launch Films
+### Direct Commercial Offerings, Briefings, Audits & Launch Films
 
+- **Weekly Executive Intelligence Briefings:** [pastlight.dev/briefings.html](https://pastlight.dev/briefings.html) — structured weekly SEC Form D, FDA 510(k), and Civil SAM.gov + Grants.gov intelligence briefings.
+- **AI Search & AI Shopping Citation Engineering:** [pastlight.dev/ai-citation.html](https://pastlight.dev/ai-citation.html) — technical remediation for `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, Shopify `/api/mcp`, `Alexa for Shopping`, and `ChatGPT Shopping`.
+- **Developer Product Launch Films (Live 60fps Showreel):** [pastlight.dev/launch-film.html](https://pastlight.dev/launch-film.html) · YouTube [@PastLiiight](https://www.youtube.com/@PastLiiight)
 - **Past Light Studio & Private Watchlists ($199/mo+):** [pastlight.dev](https://pastlight.dev/) — managed competitor pricing, SEC deal-flow/13F/insider, FDA/biotech/PubMed, recall, GLEIF KYB, GovCon/SAM/grants, and Federal Register briefings delivered to Slack, email, or webhook.
 - **AI App Rescue & Production Hardening Audits:** [pastlight.dev/ai-rescue.html](https://pastlight.dev/ai-rescue.html) — deterministic security, RLS, dependency, and architecture rescue for AI-built codebases before production scale.
 - **Deterministic ADA / WCAG Storefront Audits:** [pastlight.dev/ada-audit.html](https://pastlight.dev/ada-audit.html) — automated catalog accessibility verification with reproducible evidence reports.
 - **PDF / WCAG Document Accessibility Remediation:** [pastlight.dev/pdf-accessibility.html](https://pastlight.dev/pdf-accessibility.html) — verifiable PDF/UA & WCAG compliance audits and remediation for public-sector and enterprise libraries.
 - **Checkout Integrity & MAP Brand Enforcement:** [pastlight.dev/checkout-guard.html](https://pastlight.dev/checkout-guard.html) · [pastlight.dev/map-guard.html](https://pastlight.dev/map-guard.html)
-- **Developer Product Launch Films:** [pastlight.dev/launch-film.html](https://pastlight.dev/launch-film.html) · YouTube [@PastLiiight](https://www.youtube.com/@PastLiiight)
