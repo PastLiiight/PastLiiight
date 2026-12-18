@@ -4,13 +4,13 @@
   <img alt="Past Light — Deterministic developer tools, commercial data feeds, and launch engineering" src="./banner-dark.svg" width="100%" />
 </picture>
 
-Past Light builds deterministic engineering software: **8/8 live offline JetBrains Marketplace plugins (55 zero-port stdio MCP tools, 100% Free Community Edition compatible)** with **8 60fps launch films** and **6 free CI GitHub Actions**; **2 free zero-upload browser diagnostic tools**; **16 daily self-updating open-source public-data CLI & n8n starters** backed by **5 live commercial [Apify Store](https://apify.com/zhengheee) Actors and 50 live public example tasks**; and reproducible engineering audits, weekly briefings, and product launch films.
+Past Light builds deterministic engineering software: **8/8 live offline JetBrains Marketplace plugins (55 zero-port stdio MCP tools, 100% Free Community Edition compatible)** listed on the **Official MCP Registry** with **8 60fps launch films** and **6 free CI GitHub Actions**; **3 free zero-upload browser diagnostic tools**; **16 daily self-updating open-source public-data CLI & n8n starters** backed by **5 live commercial [Apify Store](https://apify.com/zhengheee) Actors and 50 live public example tasks**; and reproducible engineering audits, weekly briefings, and product launch films.
 
 ---
 
 ### Pinned — 8/8 Live JetBrains IDE Plugins (55 Zero-Port Stdio MCP Tools) & 6 Free GitHub Actions
 
-**Unified Zero-Port MCP Hub:** **[PastLiiight/local-precommit-mcp-gates](https://github.com/PastLiiight/local-precommit-mcp-gates)** [![CI](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml) — Auto-discovers installed JetBrains plugins & bundled JBR across Windows, macOS, and Linux to connect **Claude Code, Cursor, Codex CLI, Windsurf, and Junie** to **55 offline zero-port `stdio` MCP tools** across all **8 plugins** (**100% Free Community Edition compatible**, zero cloud uploads, zero open localhost TCP ports).
+**Unified Zero-Port MCP Hub:** **[PastLiiight/local-precommit-mcp-gates](https://github.com/PastLiiight/local-precommit-mcp-gates)** [![CI](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml/badge.svg)](https://github.com/PastLiiight/local-precommit-mcp-gates/actions/workflows/ci.yml) [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.PastLiiight-123C70.svg)](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.PastLiiight%2Flocal-precommit-mcp-gates/versions/latest) — Officially listed on the [Model Context Protocol Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.PastLiiight%2Flocal-precommit-mcp-gates/versions/latest) (`io.github.PastLiiight/local-precommit-mcp-gates`); auto-discovers installed JetBrains plugins & bundled JBR across Windows, macOS, and Linux to connect **Claude Code, Cursor, Codex CLI, Windsurf, and Junie** to **55 offline zero-port `stdio` MCP tools** across all **8 plugins** (**100% Free Community Edition compatible**, zero cloud uploads, zero open localhost TCP ports).
 
 | Plugin | Local Scope & Zero-Port Stdio MCP | JetBrains Marketplace (8/8 Live) | Launch Film (60fps) | Free GitHub Action (PR Gate) |
 | --- | --- | --- | --- | --- |
@@ -25,12 +25,13 @@ Past Light builds deterministic engineering software: **8/8 live offline JetBrai
 
 ---
 
-### Free Zero-Upload Browser Diagnostic Tools
+### 3 Free Zero-Upload Browser Diagnostic Tools
 
-| Free Tool | What It Checks Locally in Your Browser (Zero File Upload) | Live App |
+| Free Tool | What It Checks Locally in Your Browser (Zero File Upload) | Live App / Source |
 | --- | --- | --- |
-| **ADA Title II PDF/UA Instant Pre-Checker** | Instant client-side PDF/UA structure, tag tree, metadata, language & WCAG accessibility pre-check before federal/public-sector publishing | [pastlight.dev/pdf-check.html](https://pastlight.dev/pdf-check.html) |
+| **Supabase RLS, Postgres Migration & AI-App Security Checker** | Instant 100% browser-local audit for Supabase RLS policies, Postgres table-locking DDL, `.env` secret leaks & Stripe webhook security (Lovable, Cursor, Bolt, v0, Next.js) | [pastlight.dev/rls-check.html](https://pastlight.dev/rls-check.html) |
 | **AI Search & AI Shopping Citation Checker** | Instant zero-upload audit for `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, Shopify `/api/mcp`, `Alexa for Shopping` & `ChatGPT Shopping` readiness | [pastlight.dev/ai-check.html](https://pastlight.dev/ai-check.html) |
+| **ADA Title II & PDF/UA Instant Pre-Checker** | Instant client-side PDF/UA structure (`/StructTreeRoot`, `/MarkInfo`, `/Lang`, `/DisplayDocTitle`, `/Tabs /S`, `/Figure /Alt`) & export-trap pre-check | [pastlight.dev/pdf-check.html](https://pastlight.dev/pdf-check.html) · [MIT Source](https://github.com/PastLiiight/pdf-ua-browser-checker) |
 
 ---
 
