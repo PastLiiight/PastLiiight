@@ -25,12 +25,12 @@ Past Light builds deterministic engineering software: **8/8 live offline JetBrai
 
 ---
 
-### 3 Free Zero-Upload Browser Diagnostic Tools
+### 3 Free Zero-Upload Browser Diagnostic Tools (MIT Open Source)
 
-| Free Tool | What It Checks Locally in Your Browser (Zero File Upload) | Live App / Source |
+| Free Tool | What It Checks Locally in Your Browser (Zero File Upload) | Live App & MIT Source |
 | --- | --- | --- |
-| **Supabase RLS, Postgres Migration & AI-App Security Checker** | Instant 100% browser-local audit for Supabase RLS policies, Postgres table-locking DDL, `.env` secret leaks & Stripe webhook security (Lovable, Cursor, Bolt, v0, Next.js) | [pastlight.dev/rls-check.html](https://pastlight.dev/rls-check.html) |
-| **AI Search & AI Shopping Citation Checker** | Instant zero-upload audit for `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, Shopify `/api/mcp`, `Alexa for Shopping` & `ChatGPT Shopping` readiness | [pastlight.dev/ai-check.html](https://pastlight.dev/ai-check.html) |
+| **Supabase RLS, Postgres Migration & AI-App Security Checker** | Instant 100% browser-local audit for Supabase RLS policies, Postgres table-locking DDL, `.env` secret leaks & Stripe webhook security (Lovable, Cursor, Bolt, v0, Next.js) | [pastlight.dev/rls-check.html](https://pastlight.dev/rls-check.html) · [MIT Source](https://github.com/PastLiiight/supabase-rls-browser-checker) |
+| **AI Search & AI Shopping Citation Checker** | Instant zero-upload audit for `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, Shopify `/api/mcp`, `Alexa for Shopping` & `ChatGPT Shopping` readiness | [pastlight.dev/ai-check.html](https://pastlight.dev/ai-check.html) · [MIT Source](https://github.com/PastLiiight/ai-shopping-citation-browser-checker) |
 | **ADA Title II & PDF/UA Instant Pre-Checker** | Instant client-side PDF/UA structure (`/StructTreeRoot`, `/MarkInfo`, `/Lang`, `/DisplayDocTitle`, `/Tabs /S`, `/Figure /Alt`) & export-trap pre-check | [pastlight.dev/pdf-check.html](https://pastlight.dev/pdf-check.html) · [MIT Source](https://github.com/PastLiiight/pdf-ua-browser-checker) |
 
 ---
@@ -140,10 +140,13 @@ Every repository ships a zero-dependency MIT Python 3 CLI, a ready-to-import 5-n
 
 ---
 
-### Direct Commercial Offerings, Briefings, Audits & Launch Films
+### Direct Commercial Offerings, Briefings, Audits & Launch Films (24-Page Studio Hub)
 
 - **Weekly Executive Intelligence Briefings:** [pastlight.dev/briefings.html](https://pastlight.dev/briefings.html) — structured weekly SEC Form D, FDA 510(k), and Civil SAM.gov + Grants.gov intelligence briefings.
 - **AI Search & AI Shopping Citation Engineering:** [pastlight.dev/ai-citation.html](https://pastlight.dev/ai-citation.html) — technical remediation for `GPTBot`, `OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, Shopify `/api/mcp`, `Alexa for Shopping`, and `ChatGPT Shopping`.
+- **Self-Hosted B2B Interactive ROI & Quote Calculators:** [pastlight.dev/roi-calculator.html](https://pastlight.dev/roi-calculator.html) — zero-rent single-buyout B2B calculators with instant CFO PDF export.
+- **Accessible HTML5 SCORM 1.2 / 2004 Courseware Buyout:** [pastlight.dev/scorm-training.html](https://pastlight.dev/scorm-training.html) — WCAG-compliant HTML5 SCORM training packages with zero Articulate 360 lock-in.
+- **Interactive Smart-Hardware QR Guides:** [pastlight.dev/hardware-guide.html](https://pastlight.dev/hardware-guide.html) — scan-to-solve 30-second interactive troubleshooting manuals for global hardware brands.
 - **Developer Product Launch Films (Live 60fps Showreel):** [pastlight.dev/launch-film.html](https://pastlight.dev/launch-film.html) · YouTube [@PastLiiight](https://www.youtube.com/@PastLiiight)
 - **Past Light Studio & Private Watchlists ($199/mo+):** [pastlight.dev](https://pastlight.dev/) — managed competitor pricing, SEC deal-flow/13F/insider, FDA/biotech/PubMed, recall, GLEIF KYB, GovCon/SAM/grants, and Federal Register briefings delivered to Slack, email, or webhook.
 - **AI App Rescue & Production Hardening Audits:** [pastlight.dev/ai-rescue.html](https://pastlight.dev/ai-rescue.html) — deterministic security, RLS, dependency, and architecture rescue for AI-built codebases before production scale.
